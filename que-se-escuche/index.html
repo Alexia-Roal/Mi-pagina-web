@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>QUE SE ESCUCHE</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Oswald:wght@400;600;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: #fff;
+            line-height: 1.6;
+            background: 
+                linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+                url("img/fondo.jpg") no-repeat center 30% fixed; /* Imagen más arriba */
+            background-size: cover;
+        }
+
+        /* HEADER */
+        header {
+            background-color: rgba(0,0,0,0.85);
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .header-izq {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        header h1 {
+            font-family: 'Oswald', sans-serif;
+            color: #e10600;
+            font-size: 2rem;
+        }
+
+        .btn-nosotros {
+            background-color: transparent;
+            border: 2px solid #e10600;
+            color: #fff;
+            padding: 8px 16px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .btn-nosotros:hover {
+            background-color: #e10600;
+        }
+
+        /* HERO */
+        .hero {
+            text-align: center;
+            padding: 80px 20px 40px;
+        }
+
+        .hero h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.9rem;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+
+        .hero p {
+            max-width: 720px;
+            margin: 0 auto;
+            font-size: 1rem;
+            background-color: rgba(0,0,0,0.55);
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        /* BOTONES */
+        .botones {
+            margin-top: 50px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .botones a {
+            background-color: #000;
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 25px;
+            font-weight: 600;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .botones a:hover {
+            background-color: #e10600;
+        }
+
+        /* EQUIPO */
+        .equipo {
+            background-color: rgba(255,255,255,0.95);
+            color: #111;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .equipo h3 {
+            font-size: 1.4rem;
+            margin-bottom: 20px;
+        }
+
+        .equipo ul {
+            list-style: none;
+        }
+
+        .equipo li {
+            margin: 8px 0;
+            font-weight: 500;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: rgba(0,0,0,0.9);
+            color: #fff;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        .redes a {
+            color: #fff;
+            margin: 0 10px;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+
+        .redes a i {
+            margin-right: 5px;
+            color: #e10600;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-izq">
+        <!-- LOGO SVG -->
+        <svg width="55" height="55" viewBox="0 0 100 100">
+            <rect width="100" height="100" fill="#2b0f3f"/>
+            <circle cx="50" cy="45" r="28" fill="#f4a300"/>
+            <rect x="42" y="25" width="16" height="35" rx="8" fill="#555"/>
+            <rect x="46" y="60" width="8" height="15" fill="#333"/>
+        </svg>
+
+        <h1>QUE SE ESCUCHE</h1>
+    </div>
+
+    <a href="https://sites.google.com/view/queseescuche/inicio/biografia-de-nosotras" 
+   class="btn-nosotros" 
+   target="_blank">
+   Sobre nosotros
+</a>
+</header>
+
+<section class="hero">
+    <h2>“OPINIÓN JOVEN, VOCES REALES”</h2>
+
+    <p>
+        <strong>QUE SE ESCUCHE</strong> es un medio digital juvenil con enfoque periodístico que impulsa
+        el análisis crítico, la participación activa y la construcción de opinión responsable.
+        Nuestro objetivo es visibilizar las voces jóvenes en el contexto digital y social de Bolivia.
+    </p>
+
+    <div class="botones">
+        <a href="vozjuvenil.html">La voz juvenil en medios digitales</a>
+        <a href="redes.html">Redes Sociales: Información o desinformación?</a>
+    <a href="https://youtu.be/hnyaa452xEA?si=QB5biFo-sOn0lARR" target="_blank">
+        Ping pong juvenil
+    </a>
+</div>
+    </div>
+</section>
+
+<section class="equipo">
+    <h3>Equipo</h3>
+    <ul>
+        <li>Alexandra Robles</li>
+        <li>Milena Lopez</li>
+        <li>Maria Belen Gonzales</li>
+        <li>Katerin Fernandez</li>
+        <li>Eveling Llave</li>
+        <li>María Flores</li> <!-- agregado -->
+    </ul>
+</section>
+
+<footer>
+    <p>📞 +591 68703097</p>
+    <div class="redes">
+        <a href="https://www.instagram.com/queseescuche_oficial?igsh=MXdlNm04dzc1OXR4Ng==" target="_blank">
+            <i class="fab fa-instagram"></i>Instagram
+        </a>
+        <a href="https://www.facebook.com/share/1PkfagL3z2/" target="_blank">
+            <i class="fab fa-facebook"></i>Facebook
+        </a>
+        <a href="https://youtube.com/@que_seescuchepodcast?si=Zd0zZ3q5zSwJbqci" target="_blank">
+            <i class="fab fa-youtube"></i>YouTube
+        </a>
+    </div>
+</footer>
+
+</body>
+</html>
